@@ -20,7 +20,9 @@ I focus on building scalable, secure, and production-ready systems with strong a
 ## 🛠 Technical Skills
 
 ### ☁ Cloud Platforms
-- AWS (VPC, EC2, ALB, IAM, EKS, RDS, Networking)
+- AWS
+- GCP
+- Digital Ocean
 
 ### 🏗 Infrastructure as Code
 - Terraform (modular architecture, remote state, variables, outputs)
